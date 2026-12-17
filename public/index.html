@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calories</title>
+  <meta name="description" content="A simple calorie counter">
+  <meta name="theme-color" content="#0b4f8a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="screen" class="screen" tabindex="-1">
+    <p class="hint">Loading…</p>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <nav class="nav" aria-label="Main">
+    <button data-go="today">Today</button>
+    <button data-go="weight">Weight</button>
+    <button data-go="more">More</button>
+  </nav>
+  <noscript><p>Please use Chrome to open this app.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
